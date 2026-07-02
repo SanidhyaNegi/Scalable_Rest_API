@@ -1,0 +1,182 @@
+2026-07-01 13:05:14 [ERROR]: uncaughtException: listen EADDRINUSE: address already in use :::3000
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+2026-07-01 13:05:23 [ERROR]: uncaughtException: listen EADDRINUSE: address already in use :::3000
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+2026-07-01 13:05:27 [ERROR]: uncaughtException: listen EADDRINUSE: address already in use :::3000
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+2026-07-01 13:05:27 [ERROR]: uncaughtException: listen EADDRINUSE: address already in use :::3000
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+2026-07-01 13:05:29 [ERROR]: uncaughtException: listen EADDRINUSE: address already in use :::3000
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+2026-07-01 13:05:29 [ERROR]: uncaughtException: listen EADDRINUSE: address already in use :::3000
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+2026-07-01 13:05:37 [ERROR]: uncaughtException: listen EADDRINUSE: address already in use :::3000
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+2026-07-01 13:05:37 [ERROR]: uncaughtException: listen EADDRINUSE: address already in use :::3000
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+2026-07-01 13:05:41 [ERROR]: uncaughtException: listen EADDRINUSE: address already in use :::3000
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+2026-07-01 13:05:41 [ERROR]: uncaughtException: listen EADDRINUSE: address already in use :::3000
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+2026-07-01 13:05:43 [ERROR]: uncaughtException: listen EADDRINUSE: address already in use :::3000
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+2026-07-01 13:05:43 [ERROR]: uncaughtException: listen EADDRINUSE: address already in use :::3000
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+2026-07-01 13:06:02 [ERROR]: uncaughtException: listen EADDRINUSE: address already in use :::3000
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+2026-07-01 13:06:34 [ERROR]: uncaughtException: listen EADDRINUSE: address already in use :::3000
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
+Error: listen EADDRINUSE: address already in use :::3000
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at app.listen (D:\Scalable REST API\node_modules\express\lib\application.js:635:24)
+    at startServer (D:\Scalable REST API\src\server.ts:9:9)
