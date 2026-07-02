@@ -81,3 +81,4 @@ Local development uses Prisma with SQLite at `prisma/dev.db`. The Prisma schema 
 ## Docker
 
 - See `Dockerfile` and `docker-compose.yml` for a production-ready container example (uses Postgres in Docker Compose).
+// Testing my new Git workflow
